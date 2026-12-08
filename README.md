@@ -4,6 +4,4 @@ Prototipe web interaktif bergaya game untuk penelitian *Rekayasa Struktur Elektr
 
 Alur: memanah tujuan penelitian → atelier alkemis (monolayer TlN) → meja kerja (metode) → memilih gulungan gaya bangunan → ruangan berisi hasil simulasi EnergyPlus → tamat.
 
-Buka `index.html` di peramban, atau aktifkan GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
-
 Catatan: hasil yang ditampilkan adalah temuan awal berbasis komputasi dan simulasi.
